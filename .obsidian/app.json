@@ -1,0 +1,18 @@
+{
+  "attachmentFolderPath": "_Allegati",
+  "newLinkFormat": "shortest",
+  "propertiesInDocument": "hidden",
+  "livePreview": true,
+  "defaultViewMode": "preview",
+  "foldHeading": true,
+  "showIndentGuide": true,
+  "showInlineTitle": false,
+  "showLineNumber": false,
+  "foldIndent": true,
+  "promptDelete": true,
+  "alwaysUpdateLinks": true,
+  "readableLineLength": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "z_Unorganized",
+  "tabSize": 6
+}

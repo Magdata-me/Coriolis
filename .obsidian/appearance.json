@@ -1,0 +1,18 @@
+{
+  "showRibbon": true,
+  "accentColor": "",
+  "cssTheme": "Minimal",
+  "enabledCssSnippets": [
+    "TTRPGCallouts",
+    "BetterLeafletIcons",
+    "Banned_Fade",
+    "supercharged-links-gen",
+    "BOTCallouts",
+    "coriolis"
+  ],
+  "showViewHeader": true,
+  "nativeMenus": true,
+  "translucency": false,
+  "theme": "obsidian",
+  "baseFontSize": 15
+}

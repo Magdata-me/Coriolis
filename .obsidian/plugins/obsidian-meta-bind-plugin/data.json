@@ -1,0 +1,427 @@
+{
+  "devMode": false,
+  "ignoreCodeBlockRestrictions": true,
+  "preferredDateFormat": "DD/MM/yyyy",
+  "useUsDateInputOrder": false,
+  "firstWeekday": {
+    "index": 1,
+    "name": "Monday",
+    "shortName": "Mo"
+  },
+  "syncInterval": 200,
+  "minSyncInterval": 50,
+  "maxSyncInterval": 1000,
+  "enableJs": false,
+  "viewFieldDisplayNullAsEmpty": true,
+  "enableSyntaxHighlighting": true,
+  "enableEditorRightClickMenu": true,
+  "inputFieldTemplates": [
+    {
+      "name": "Tags",
+      "declaration": "INPUT[inlineSelect(option(#Location), option(#Settlement), option(#Character), option(#Organization), option(#NPC), option(#Player), option(#POI), option(#SessionNote), option(#Service), option(#Letter), option(#Party), option(#Deity), option(#Geography), option(#Landmark), option(#Ancestry), option(#Quest), option(#KeyedLocation), option(#District), option(#Key), option(#Adventure), option(#County), option(#Literature), option(#JourneyBoard), option(#Planet), option(#Existence), option(#Hierarchy))]"
+    },
+    {
+      "name": "Ancestry",
+      "declaration": "INPUT[inlineSelect(option(Dwarf), option(Elf), option(Human))]"
+    },
+    {
+      "name": "Heritage",
+      "declaration": "INPUT[inlineSelect(option(null),option(Half-Elf),option(Half-Orc))]"
+    },
+    {
+      "name": "Gender",
+      "declaration": "INPUT[inlineSelect(option(null), option(Male), option(Female), option(N/A))]"
+    },
+    {
+      "name": "Pronouns",
+      "declaration": "INPUT[inlineSelect(option(null), option(He/Him), option(She/Her), option(They/Them))]"
+    },
+    {
+      "name": "Sexuality",
+      "declaration": "INPUT[inlineSelect(option(null), option(Straight), option(Gay), option(Bisexual), option(Asexual))]"
+    },
+    {
+      "name": "Age",
+      "declaration": "INPUT[inlineSelect(option(null), option(Infant), option(Child), option(Teen), option(Young Adult), option(Adult), option(Mature Adult), option(Elderly), option(Ancient))]"
+    },
+    {
+      "name": "Alignment",
+      "declaration": "INPUT[inlineSelect(option(null), option(Lawful Good), option(Neutral Good), option(Chaotic Good), option(Lawful Neutral), option(True Neutral), option(Chaotic Neutral), option(Lawful Evil), option(Neutral Evil), option(Chaotic Evil))]"
+    },
+    {
+      "name": "Occupation",
+      "declaration": "INPUT[inlineSelect(option(Merchant), option(Noble), option(Adventurer), option(Alchemist), option(Barkeeper), option(Blacksmith), option(Courier), option(Enchanter), option(Farmer), option(Guard), option(Historian), option(Librarian), option(Mage), option(Priest), option(Royal), option(Servant), option(Stablehand), option(Steward), option(Teacher), option(Hunter), option(Chief), option(Hierarch), option(High Priest), option(Spy), option(Tailor), option(Kingsguard), option(Builder), option(Criminal), option(Artisan), option(Scribe), option(Apothecary), option(Diplomat), option(Healer), option(Entertainer), option(Innkeeper), option(Sailor), option(Mercenary), option(Explorer), option(Astrologer), option(Cartographer), option(Executioner), option(Mystic), option(Oracle), option(Pilgrim), option(Squire), option(Town Crier), option(Troubadour), option(Vagrant), option(Weaponsmith), option(Zoologist), option(Burglar), option(Dancer), option(Engineer), option(Falconer), option(Herbalist), option(Jeweler), option(Knight), option(Linguist), option(Minstrel), option(Painter), option(Ratcatcher), option(Tinker), option(Urchin), option(Vigilante), option(Wainwright), option(Animal Trainer), option(Bounty Hunter), option(Druid), option(Fletcher), option(Gravedigger), option(Illuminator), option(Juggler), option(Mason), option(Navigator), option(Perfumer), option(Sculptor), option(Tavern Keeper), option(Venturer), option(Water Clock Maker), option(Youth Counselor), option(Falconry Trainer), option(Courtier), option(Stable Master), option(Fortune Teller), option(Lumberjack), option(Beekeeper), option(Midwife), option(Falconry Breeder), option(Falconry Handler), option(Horse Trainer), option(Falconry Expert), option(Horse Whisperer), option(Soldier))]"
+    },
+    {
+      "name": "Condition",
+      "declaration": "INPUT[inlineSelect(option(Null), option(Healthy), option(Hurt), option(Sick), option(Dying), option(Dead) )]"
+    },
+    {
+      "name": "SettlementType",
+      "declaration": "INPUT[inlineSelect(option(null), option(Thorp), option(Hamlet), option(Village), option(Small Town), option(Large Town), option(Small City), option(Large City), option(Metropolis))]"
+    },
+    {
+      "name": "Terrain",
+      "declaration": "INPUT[inlineSelect(option(Hills), option(Plains), option(Urban), option(River), option(Ocean), option(Forest), option(Mountains), option(Desert), option(Swamp), option(Tundra), option(Jungle), option(Caves), option(Canyon), option(Valley), option(Marsh), option(Ruins), option(Highlands), option(Coastline), option(Farmland), option(Moorland), option(Badlands), option(Plateau), option(Waterfalls), option(Gorge), option(Glacial Region), option(Volcanic Region), option(Wasteland), option(Savanna), option(Estuary), option(Archipelago), option(Iceberg Field), option(Lava Fields), option(Fjord), option(Sinkhole), option(Oasis), option(Lagoon), option(Dunes), option(Hot Springs), option(Vineyard), option(Orchard), option(Fen), option(Steppe), option(Barrens), option(Crag), option(Peninsula), option(Quicksand), option(Ravine), option(Cliffs), option(Delta), option(Geyser Field))]"
+    },
+    {
+      "name": "Defence",
+      "declaration": "INPUT[inlineSelect(option(null), option(None), option(Pathetic), option(Weak), option(Average), option(Strong), option(Formidable))]"
+    },
+    {
+      "name": "GovernmentType",
+      "declaration": "INPUT[inlineSelect(option(Autocracy), option(Bureaucracy), option(Confederacy), option(Democracy), option(Dictatorship), option(Feudalism), option(Gerontocracy), option(Hierarchy), option(Kleptocracy), option(Magocracy), option(Martiarchy), option(Meritocracy), option(Stratocracy), option(Monarchy), option(Oligarchy), option(Plutocracy), option(Republic), option(Satrapy), option(Theocracy))]"
+    },
+    {
+      "name": "Goods",
+      "declaration": "INPUT[inlineSelect(option(Lumber), option(Stone), option(Grain), option(Iron), option(Copper), option(Steel), option(Coal), option(Wool), option(Silk), option(Leather), option(Spices), option(Wine), option(Ale), option(Pottery), option(Glassware), option(Timber), option(Gemstones), option(Furs), option(Oil), option(Hides), option(Cotton), option(Silver), option(Gold), option(Salt), option(Horses), option(Exotic Woods), option(Livestock), option(Herbs), option(Precious Metals), option(Dyes), option(Perfumes), option(Medicinal Plants), option(Weapons), option(Armor), option(Textiles), option(Marble), option(Tobacco), option(Fur Pelts), option(Quills), option(Mirrors), option(Honey), option(Candles), option(Sulfur), option(Cheese), option(Parchment), option(Potions), option(Charcoal), option(Alabaster), option(Tea Leaves), option(Rare Books), option(Ivory), option(Tapestries), option(Sculptures), option(Rare Spices), option(Maps), option(Exotic Animals), option(Rare Seeds), option(Incense), option(Pearls), option(Amber), option(Coral), option(Manuscripts), option(Silverware), option(Bells), option(Tallow), option(Clocks), option(Baskets), option(Carpets), option(Exotic Feathers), option(Truffles), option(Statuettes), option(Embroidery), option(Rare Fish), option(Puppets), option(Perfumed Oils), option(Music Instruments), option(Stained Glass), option(Goblets), option(Tinctures), option(Figurines), option(Crystals), option(Wigs), option(Engravings), option(Masks), option(Globes), option(Cogs), option(Locks), option(Horseshoes), option(Spindles), option(Compasses), option(Telescopes), option(Stamps), option(Astrolabes), option(Mechanical Puppets), option(Orreries), option(Spyglasses), option(Celestial Globes), option(Automatons), option(Tapestry), option(Onyx))]"
+    },
+    {
+      "name": "OrganizationType",
+      "declaration": "INPUT[inlineSelect(option(Alliance), option(Army), option(Association), option(Band), option(Battalion), option(Brotherhood), option(Cabal), option(Cartel), option(Circle), option(Clan), option(Coalition), option(Colony), option(Company), option(Congregation), option(Council), option(Covenant), option(Crew), option(Corps), option(Coven), option(Cult), option(Domain), option(Faction), option(Faith), option(Fellowship), option(Gang), option(Guild), option(House), option(Legion), option(Magic), option(Nation), option(Order), option(Outfit), option(Pack), option(Sect), option(Society), option(Squad), option(Syndicate), option(Team), option(Tribe), option(Trade), option(Union), option(Watch))]"
+    },
+    {
+      "name": "POIType",
+      "declaration": "INPUT[inlineSelect(option(Arena),option(Bathhouse),option(Brewery),option(Bridge),option(Castle),option(Cave),option(Cemetery),option(Farm),option(Guildhall),option(Historical Site),option(House),option(Keep),option(Mage Tower),option(Mill),option(Mine),option(Monument),option(Mountain),option(Portal),option(Road),option(Ruins),option(Shop [Antiques and Relics]),option(Shop [Apothecary]),option(Shop [Architect]),option(Shop [Bakery]),option(Shop [Black Market]),option(Shop [Blacksmith]),option(Shop [Bookstore]),option(Shop [Bricker]),option(Shop [Builder]),option(Shop [Butcher]),option(Shop [Candlemaker]),option(Shop [Cartographer]),option(Shop [Carpenter]),option(Shop [Charcoal Kiln]),option(Shop [Fishmonger]),option(Shop [Fletcher]),option(Shop [General]),option(Shop [Glassblower]),option(Shop [Herbalist]),option(Shop [Jewelry]),option(Shop [Lumberyard]),option(Shop [Magic]),option(Shop [Mail Service]),option(Shop [Mason]),option(Shop [Merchant Stall]),option(Shop [Musical Instruments]),option(Shop [Potion]),option(Shop [Pottery]),option(Shop [Scribe]),option(Shop [Shoemaker]),option(Shop [Stables]),option(Shop [Tanner]),option(Shop [Tavern]),option(Shop [Tailor]),option(Shop [Tinkerer]),option(Shop [Winery]),option(Shop [Weaver]),option(Shrine),option(Statue),option(Temple),option(Tinkerer),option(Town Square),option(Volcano),option(Well),option(Witch Hut),option(Forest),option(Lake),option(Lair),option(Hideout),option(Orchard))]"
+    },
+    {
+      "name": "LetterStatus",
+      "declaration": "INPUT[inlineSelect(option(null), option(Sent), option(In Transit), option(Delivered), option(Lost), option(Stolen), option(Complete))]"
+    },
+    {
+      "name": "Party1Relation",
+      "declaration": "INPUT[inlineSelect(option(null), option(Friend), option(Family), option(Ally), option(Enemy), option(Unmet), option(Acquaintance), option(Like), option(Dislike))]"
+    },
+    {
+      "name": "Null",
+      "declaration": "INPUT[inlineSelect(option(null))]"
+    },
+    {
+      "name": "Language",
+      "declaration": "INPUT[inlineSelect(option(Common), option(Dwarven), option(Elven))]"
+    },
+    {
+      "name": "DistrictType",
+      "declaration": "INPUT[inlineSelect(option(Residential), option(Commercial), option(Industrial), option(Cultural), option(Recreational), option(Agricultural), option(Historical), option(Financial), option(Educational), option(Medical), option(Entertainment))]"
+    },
+    {
+      "name": "Status",
+      "declaration": "INPUT[inlineSelect(option(null), option(✅), option(⏳), option(❌))]"
+    },
+    {
+      "name": "DeityPower",
+      "declaration": "INPUT[inlineSelect(option(null), option(Greater God), option(Lesser God), option(Demigod))]"
+    }
+  ],
+  "buttonTemplates": [
+    {
+      "label": "New NPC",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-NPC",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:3ad71beb-875e-49a5-890a-c7d60338a327"
+        }
+      ]
+    },
+    {
+      "label": "New Organization",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Organization",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:a7b9a9e0-2272-4d4e-9902-dfe7be88a319"
+        }
+      ]
+    },
+    {
+      "label": "New Player",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Player",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:73a1bf99-4947-4b82-8771-7f8926b9f3d3"
+        }
+      ]
+    },
+    {
+      "label": "New Party Dashboard",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Party-Dashboard",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:77ad7a38-30f7-46f2-924f-f9fb50f05c89"
+        }
+      ]
+    },
+    {
+      "label": "New Point Of Interest",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-POI",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:c0559b19-cd3c-4fa2-a156-5c2d60d5bafe"
+        }
+      ]
+    },
+    {
+      "label": "New Settlement",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Settlement",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:fb0d513f-caa5-4f49-9883-04286d97f999"
+        }
+      ]
+    },
+    {
+      "label": "New Geography",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Geography",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:4c143266-fc5f-4f68-8943-8a4cd9cff045"
+        }
+      ]
+    },
+    {
+      "label": "New Session",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Session",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:13d05878-e695-499a-a342-a31006f5668f"
+        }
+      ]
+    },
+    {
+      "label": "New Letter",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Letter",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:47c04e97-adf5-4b12-bd15-bb66b86cd64e"
+        }
+      ]
+    },
+    {
+      "label": "New County",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-County",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:8dae9340-e2bc-4f02-9a39-dd23aec89dad"
+        }
+      ]
+    },
+    {
+      "label": "New District",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-District",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:1da46921-f47a-4f89-88e0-5e8fc155d560"
+        }
+      ]
+    },
+    {
+      "label": "New Deity",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Deity",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:2669722c-3d5f-4ac1-8141-c1b6dcef0b75"
+        }
+      ]
+    },
+    {
+      "label": "New Adventure",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Adventure",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:29e22750-c4be-4905-a4c3-0b42299c86be"
+        }
+      ]
+    },
+    {
+      "label": "New Service",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Service",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:a4029407-1287-450a-9b74-4129409561c9"
+        }
+      ]
+    },
+    {
+      "label": "New Quest",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Quest",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:e43e5aac-83d3-4993-b390-048a451f141b"
+        }
+      ]
+    },
+    {
+      "label": "New Literature",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Literature",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:adcb07d3-b4b2-45c9-9dfb-b09dd91ea32a"
+        }
+      ]
+    },
+    {
+      "label": "New Excalidraw",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Excalidraw",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "obsidian-excalidraw-plugin:excalidraw-autocreate-newtab"
+        }
+      ]
+    },
+    {
+      "label": "New Journey Board",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Journey-Board",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:e9178a22-fe4e-43c0-bf82-6a292baf691d"
+        }
+      ]
+    },
+    {
+      "label": "Reload Obsidian",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "Reload-Obsidian",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "app:reload"
+        }
+      ]
+    },
+    {
+      "label": "New Hierarchy",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Hierarchy",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:10e26885-c0f8-4704-8b90-f351f64ea1e9"
+        }
+      ]
+    },
+    {
+      "label": "New Planet",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Planet",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:0576cc54-4b61-4f73-bdcb-7edb0550b26e"
+        }
+      ]
+    },
+    {
+      "label": "New Plane",
+      "hidden": false,
+      "class": "",
+      "tooltip": "",
+      "id": "New-Plane",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "command",
+          "command": "quickadd:choice:0e9449b6-ae93-4cbe-85b0-2689fdac9b47"
+        }
+      ]
+    }
+  ],
+  "excludedFolders": []
+}

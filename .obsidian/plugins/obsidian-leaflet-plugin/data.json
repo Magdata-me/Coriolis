@@ -1,0 +1,1186 @@
+{
+  "mapMarkers": [
+    {
+      "id": "Valdian - Gilded Guarters",
+      "lastAccessed": 1707413417438,
+      "markers": [
+        {
+          "id": "ID_0939ca6bd8fb",
+          "type": "Tavern",
+          "loc": [
+            -86.17803195221272,
+            158.30680853670202
+          ],
+          "link": "Bear and Bottle",
+          "layer": "%5B%5BValdian%20-%20Gilded%20Quarters.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            0.559635204725416,
+            0.37205842181203547
+          ],
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_fb79e87b194a",
+          "type": "Shop",
+          "loc": [
+            -154.78788007485758,
+            165.87120815479358
+          ],
+          "link": "Dancing Hourglass",
+          "layer": "%5B%5BValdian%20-%20Gilded%20Quarters.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            0.5863763434548602,
+            0.6682693149481169
+          ],
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        }
+      ],
+      "overlays": [],
+      "shapes": [],
+      "files": [
+        "Campaign/Districts/Gilded Quarters.md"
+      ]
+    },
+    {
+      "id": "Valdian",
+      "lastAccessed": 1707413417438,
+      "markers": [
+        {
+          "id": "ID_c8f868b80a88",
+          "type": "District",
+          "loc": [
+            -183.06439592380735,
+            123.97727205536576
+          ],
+          "layer": "%5B%5BValdianMap.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            0.5188690433915386,
+            0.6675091920649311
+          ],
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_2b78a83bb85a",
+          "type": "District",
+          "loc": [
+            -157.90908822724288,
+            116.76136015761949
+          ],
+          "link": "Gilded Quarters",
+          "layer": "%5B%5BValdianMap.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            0.4886690459120879,
+            0.5757851895250424
+          ],
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        }
+      ],
+      "overlays": [],
+      "shapes": [
+        {
+          "type": "polygon",
+          "color": "#3388FF",
+          "vertices": [
+            {
+              "lat": -204.42472691088125,
+              "lng": 126.3089488920163,
+              "id": "ID_b8787b1b0afa",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -189.6747254104335,
+              "lng": 138.93395009603023,
+              "id": "ID_f9d8d90b0aba",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -177.92472421516158,
+              "lng": 132.4339494761419,
+              "id": "ID_f97aabb90918",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -170.42472345222203,
+              "lng": 133.43394957150932,
+              "id": "ID_2bfbdb894a68",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -161.6747225621259,
+              "lng": 123.18394859399305,
+              "id": "ID_792a1bb86818",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -164.1747228164391,
+              "lng": 113.18394764031865,
+              "id": "ID_0a3a7ba9abc8",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -189.42472538500218,
+              "lng": 115.9339479025791,
+              "id": "ID_bba9484ac86b",
+              "targets": {
+                "vertexIds": []
+              }
+            }
+          ]
+        },
+        {
+          "type": "polygon",
+          "color": "#af1db9",
+          "vertices": [
+            {
+              "lat": -161.2922594939941,
+              "lng": 109.28517392613162,
+              "id": "ID_b9f85a7a6a68",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -152.04225855303534,
+              "lng": 111.53517414070836,
+              "id": "ID_6aab98ea2aa8",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -150.04225834958478,
+              "lng": 122.34767517186881,
+              "id": "ID_bb6bcadaf86b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -155.04225885821114,
+              "lng": 124.3476753626037,
+              "id": "ID_fb09bbd859e8",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -161.54225951942541,
+              "lng": 122.66017520167114,
+              "id": "ID_6a0a28aa1a9a",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -164.60475983095904,
+              "lng": 112.9101742718386,
+              "id": "ID_2b6a38bb5b18",
+              "targets": {
+                "vertexIds": []
+              }
+            }
+          ]
+        }
+      ],
+      "files": [
+        "Campaign/Settlements/Valdian.md"
+      ]
+    },
+    {
+      "id": "gaiastra1",
+      "locked": false,
+      "lastAccessed": 1721337812896,
+      "markers": [
+        {
+          "id": "ID_da28dad9ca88",
+          "type": "default",
+          "loc": [
+            333.8000183105469,
+            227.39996337890625
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_5a888aa988d9",
+          "type": "POI",
+          "loc": [
+            327.875,
+            227.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_d8c8998abb29",
+          "type": "District",
+          "loc": [
+            329.875,
+            237.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_28183b799bbb",
+          "type": "Shop",
+          "loc": [
+            331.875,
+            235.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_0978ba9b88c8",
+          "type": "Tavern",
+          "loc": [
+            325.875,
+            221.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_d90b595b8868",
+          "type": "Tavern",
+          "loc": [
+            315.875,
+            231.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_2918ba281bba",
+          "type": "District",
+          "loc": [
+            321.875,
+            219.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_e9ca2a2b7a6b",
+          "type": "POI",
+          "loc": [
+            321.875,
+            228.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_a8db29395a78",
+          "type": "default",
+          "loc": [
+            323.4000244140625,
+            225.79998779296875
+          ],
+          "link": "Nexus",
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_ba585a7a4a78",
+          "type": "default",
+          "loc": [
+            296.875,
+            164.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_ab2b093a096a",
+          "type": "default",
+          "loc": [
+            255.875,
+            182.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_18eb786b0a8b",
+          "type": "default",
+          "loc": [
+            283.875,
+            204.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_5b6a08a9da09",
+          "type": "default",
+          "loc": [
+            273.875,
+            256.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_baca38e82be9",
+          "type": "default",
+          "loc": [
+            361.79998779296875,
+            279.4000244140625
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_f9cb4b5a481a",
+          "type": "default",
+          "loc": [
+            402.875,
+            186.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_c9ca18a9893a",
+          "type": "default",
+          "loc": [
+            277.875,
+            385.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_086a48ba79ea",
+          "type": "default",
+          "loc": [
+            354.875,
+            384.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_5b68294b9b98",
+          "type": "default",
+          "loc": [
+            347.875,
+            503.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_cb6bfb885b7a",
+          "type": "default",
+          "loc": [
+            189.875,
+            316.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_c98a3aba0819",
+          "type": "default",
+          "loc": [
+            220.875,
+            452.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_7b0a08d859ca",
+          "type": "default",
+          "loc": [
+            34.875,
+            450.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_99e8daca497a",
+          "type": "default",
+          "loc": [
+            485.875,
+            243.5
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_8b0ad96bc9d9",
+          "type": "default",
+          "loc": [
+            476.1999969482422,
+            204.79998779296875
+          ],
+          "layer": "%5B%5Bsolo%20deserto%20.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": 2,
+          "maxZoom": null,
+          "tooltip": "hover"
+        }
+      ],
+      "overlays": [],
+      "shapes": [
+        {
+          "type": "rectangle",
+          "color": "#3388FF",
+          "vertices": [
+            {
+              "lat": 660,
+              "lng": 958.4000244140625,
+              "id": "ID_793acbfa09ab",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 660,
+              "lng": 1046.2000732421875,
+              "id": "ID_4a6a9b19f979",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 649.1999969482422,
+              "lng": 1046.2000732421875,
+              "id": "ID_c93b2a790a59",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 649.1999969482422,
+              "lng": 958.4000244140625,
+              "id": "ID_c8e919eb1b3a",
+              "targets": {
+                "vertexIds": []
+              }
+            }
+          ]
+        },
+        {
+          "type": "polyline",
+          "color": "#c72323",
+          "vertices": [
+            {
+              "lat": 251.60000610351562,
+              "lng": 251,
+              "id": "ID_9ac93b39481a",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 284,
+              "lng": 222,
+              "id": "ID_bbbbc8fb7ac8",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 318,
+              "lng": 210,
+              "id": "ID_481abb3b994a",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 344.20001220703125,
+              "lng": 169,
+              "id": "ID_3bba88ba091a",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 379.4000244140625,
+              "lng": 161.79998779296875,
+              "id": "ID_0a3b4aa94888",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 379.4000244140625,
+              "lng": 161.79998779296875,
+              "id": "ID_2bdbebfad99a",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 418.3999938964844,
+              "lng": 165.20001220703125,
+              "id": "ID_ca79a8ca9a2b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 418.3999938964844,
+              "lng": 165.20001220703125,
+              "id": "ID_495bbb289a9b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 431,
+              "lng": 199.5999755859375,
+              "id": "ID_6bdbb86a0b98",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 425.3999938964844,
+              "lng": 227,
+              "id": "ID_993998ba7a59",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 424,
+              "lng": 259,
+              "id": "ID_f838c94b08ca",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 389.3999938964844,
+              "lng": 296.79998779296875,
+              "id": "ID_18980b3b9a2a",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 347.20001220703125,
+              "lng": 308,
+              "id": "ID_7ad8aa99d94b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 300,
+              "lng": 306,
+              "id": "ID_a9f84a698a5b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 256,
+              "lng": 298,
+              "id": "ID_9bdaca496889",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 251.60000610351562,
+              "lng": 251,
+              "id": "ID_a829bbbb7919",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 251.60000610351562,
+              "lng": 251,
+              "id": "ID_794bba38f8e8",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 256,
+              "lng": 298,
+              "id": "ID_bb09f9db8be8",
+              "targets": {
+                "vertexIds": []
+              }
+            }
+          ],
+          "arrows": false,
+          "reversed": false
+        }
+      ],
+      "files": [
+        "Campaign/Geography/Gaiastra.md"
+      ]
+    },
+    {
+      "id": "TBD",
+      "locked": false,
+      "lastAccessed": 1722533727082,
+      "markers": [],
+      "overlays": [],
+      "shapes": [
+        {
+          "type": "polyline",
+          "color": "#3388FF",
+          "vertices": [
+            {
+              "lat": -4.722423636121596,
+              "lng": 1.8395824854306277,
+              "id": "ID_6949ba38b8b8",
+              "targets": {
+                "vertexIds": [
+                  "ID_993b5aeb493b",
+                  "ID_797a3b79ab8a"
+                ]
+              }
+            },
+            {
+              "lat": -4.070559572215247,
+              "lng": 1.8285339419745879,
+              "id": "ID_7a28490b08b8",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -3.7280547250780134,
+              "lng": 1.4970776382933937,
+              "id": "ID_ea0acbba8a0b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -3.7943459858142523,
+              "lng": 0.7457766832826869,
+              "id": "ID_2a8bc88978b8",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -4.4683071366326805,
+              "lng": 0.9225533785793238,
+              "id": "ID_ba88c82ba8ba",
+              "targets": {
+                "vertexIds": [
+                  "ID_4a78e9fb492a"
+                ]
+              }
+            },
+            {
+              "lat": -4.733472179577635,
+              "lng": 1.8285339419745879,
+              "id": "ID_797a3b79ab8a",
+              "targets": {
+                "vertexIds": [
+                  "ID_993b5aeb493b",
+                  "ID_6949ba38b8b8"
+                ]
+              }
+            }
+          ],
+          "arrows": false,
+          "reversed": false
+        },
+        {
+          "type": "polyline",
+          "color": "#180755",
+          "vertices": [
+            {
+              "lat": -4.602822934046353,
+              "lng": 0.30052051687419795,
+              "id": "ID_e808a8d81b2b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -4.368870245528322,
+              "lng": 0.5800485314420898,
+              "id": "ID_b8ab4b094b78",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -4.4683071366326805,
+              "lng": 0.9225533785793238,
+              "id": "ID_4a78e9fb492a",
+              "targets": {
+                "vertexIds": [
+                  "ID_ba88c82ba8ba"
+                ]
+              }
+            },
+            {
+              "lat": -4.733472179577635,
+              "lng": 1.8285339419745879,
+              "id": "ID_993b5aeb493b",
+              "targets": {
+                "vertexIds": [
+                  "ID_797a3b79ab8a",
+                  "ID_6949ba38b8b8"
+                ]
+              }
+            },
+            {
+              "lat": -4.967424868095667,
+              "lng": 0.48392640567941636,
+              "id": "ID_fa1aeb58199a",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -4.602822934046353,
+              "lng": 0.30052051687419795,
+              "id": "ID_c95819f94b7b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -4.602822934046353,
+              "lng": 0.30052051687419795,
+              "id": "ID_fa09393bcb48",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -4.602822934046353,
+              "lng": 0.30052051687419795,
+              "id": "ID_a928fafb2a39",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -4.602822934046353,
+              "lng": 0.30052051687419795,
+              "id": "ID_a87b58ab299a",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -4.602822934046353,
+              "lng": 0.30052051687419795,
+              "id": "ID_99fa98ebc8f9",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -4.602822934046353,
+              "lng": 0.30052051687419795,
+              "id": "ID_d90b7b5b1888",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -4.602822934046353,
+              "lng": 0.30052051687419795,
+              "id": "ID_8bfbf8da59f9",
+              "targets": {
+                "vertexIds": []
+              }
+            }
+          ],
+          "arrows": false,
+          "reversed": false
+        },
+        {
+          "type": "polygon",
+          "color": "#3388FF",
+          "vertices": [
+            {
+              "lat": -185.40340665878736,
+              "lng": -127.42065060149045,
+              "id": "ID_7b4a387bbb2b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -185.40340665878736,
+              "lng": -127.42065060149045,
+              "id": "ID_6b597a683adb",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -181.93856616762412,
+              "lng": -127.98632739476511,
+              "id": "ID_e9ea8b184ab8",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -193.4644196484767,
+              "lng": -128.5520257672262,
+              "id": "ID_e81a0988eb5b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -210.57640699006913,
+              "lng": -131.66329128860974,
+              "id": "ID_0a384aa9b8bb",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -184.48415489573298,
+              "lng": -128.19847237663294,
+              "id": "ID_88c80bea3899",
+              "targets": {
+                "vertexIds": []
+              }
+            }
+          ]
+        }
+      ],
+      "files": [
+        "Campaign/Points of Interest/Mc Alley Literature Academy.md"
+      ]
+    }
+  ],
+  "defaultMarker": {
+    "type": "default",
+    "iconName": "map-marker",
+    "color": "#dddddd",
+    "transform": {
+      "size": 6,
+      "x": 0,
+      "y": -2
+    }
+  },
+  "markerIcons": [
+    {
+      "type": "POI",
+      "iconName": "binoculars",
+      "color": "#000000",
+      "alpha": 1,
+      "layer": false,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    },
+    {
+      "type": "District",
+      "iconName": "asterisk",
+      "color": "#000000",
+      "alpha": 1,
+      "layer": false,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    },
+    {
+      "type": "Tavern",
+      "iconName": "beer",
+      "color": "#000000",
+      "alpha": 1,
+      "layer": false,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    },
+    {
+      "type": "Shop",
+      "iconName": "tag",
+      "color": "#000000",
+      "alpha": 1,
+      "layer": false,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    }
+  ],
+  "color": "#dddddd",
+  "lat": 39.983334,
+  "long": -82.98333,
+  "notePreview": false,
+  "layerMarkers": true,
+  "previousVersion": "6.0.2",
+  "version": {
+    "major": 6,
+    "minor": 0,
+    "patch": 2
+  },
+  "warnedAboutMapMarker": false,
+  "copyOnClick": false,
+  "displayMarkerTooltips": "hover",
+  "displayOverlayTooltips": true,
+  "configDirectory": null,
+  "mapViewEnabled": true,
+  "mapViewParameters": {
+    "darkMode": false,
+    "defaultZoom": 1,
+    "distanceMultiplier": 1,
+    "drawColor": "#3388ff",
+    "geojson": [],
+    "geojsonColor": "#3388ff",
+    "gpx": [],
+    "gpxColor": "#3388ff",
+    "height": "600px",
+    "image": "[[solo deserto .jpg]]",
+    "imageOverlay": [],
+    "isMapView": false,
+    "layers": [
+      "[[solo deserto .jpg]]"
+    ],
+    "linksFrom": [],
+    "linksTo": [],
+    "marker": [],
+    "commandMarker": [],
+    "markerFile": [],
+    "markerFolder": [],
+    "markerTag": [],
+    "maxZoom": 10,
+    "minZoom": "0,3",
+    "osmLayer": true,
+    "overlay": [],
+    "overlayColor": "blue",
+    "scale": 1,
+    "showAllMarkers": false,
+    "tileServer": [],
+    "verbose": false,
+    "zoomDelta": 0.5,
+    "zoomFeatures": false,
+    "id": "gaiastra1",
+    "lock": true,
+    "recenter": true,
+    "noScrollZoom": false,
+    "bounds": [
+      [
+        0,
+        0
+      ],
+      [
+        609,
+        563
+      ]
+    ],
+    "width": "640px",
+    "lat": 304,
+    "long": 563,
+    "unit": "km",
+    "filterTag": []
+  },
+  "enableDraw": true,
+  "defaultUnitType": "imperial",
+  "defaultTile": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+  "defaultTileDark": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+  "defaultAttribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors &copy; <a href=\"https://carto.com/attributions\">CARTO</a>",
+  "defaultTileSubdomains": "a,b,c,d"
+}
